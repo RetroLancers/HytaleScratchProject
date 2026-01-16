@@ -1,14 +1,14 @@
 {
-    "Group": "Example",
-    "Name": "ExamplePlugin",
-    "Version": "0.0.2",
-    "Description": "An example plugin for HyTale!",
+    "Group": "FoeThenFriend",
+    "Name": "FoeThenFriend",
+    "Version": "0.0.3",
+    "Description": "Kill something, then make it your friend.",
     "Authors": [
         {
             "Name": "It's you!"
         }
     ],
-    "Website": "example.org",
+    "Website": "retrolancers.com",
     "ServerVersion": "*",
     "Dependencies": {
         
@@ -17,6 +17,6 @@
         
     },
     "DisabledByDefault": false,
-    "Main": "org.example.plugin.ExamplePlugin",
+    "Main": "org.ender9x.FoeThenFriendPlugin",
     "IncludesAssetPack": true
 }
